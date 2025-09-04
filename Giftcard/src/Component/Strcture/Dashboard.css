@@ -1,0 +1,210 @@
+:root{
+     height: 100vh;
+    --bg-color1 :  white;
+     --bg-color2 :  black;
+    --display1 :  flex;
+    --flex-direction: column;
+   --align-item : center;
+   --justify-content: space-between;
+   --justify-content-center: center;
+  --border:1px solid  rgb(228, 117, 26);
+  --border-radius: 8px;
+
+}
+
+.gift-card-border{
+    border: var(--border);
+    border-radius: var(--border-radius);
+}
+/* Navbar */
+
+.gift-card-navbar{
+     position: sticky;
+     top: 0;
+     left: 0;
+     right: 0;
+    background-color: var(--bg-color1);
+     padding: 30px;
+}
+.gift-card-nav{
+    display: var(--display1);
+    
+    justify-content: var(--justify-content);
+}
+.gift-card-navoption{
+   
+    display: var(--display1);
+    align-items: var(--align-item);
+}
+.gift-card-navsearch{
+    width: 60%;
+    height: 60%
+
+}
+
+/* Dashboard */
+
+
+/* OfferComponent */
+
+/* .dashboard-header{
+
+    background-image: url("/gifcad-bgimg.jpeg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-color: var( --bg-color1 );
+    width: 100%;
+  
+} */
+.dashboard-header {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+}
+
+
+.dashboard-header::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-image: url("/gifcad-bgimg.jpeg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  filter: blur(4px);  
+  z-index: 0;
+}
+
+
+.dashboard-header > * {
+  position: relative;
+  z-index: 1;
+}
+
+
+
+.dashboard-header-part1 {
+  width: 35%;
+  height: 250px;
+  overflow: hidden;
+  position: relative;
+}
+
+.gift-card-img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+
+.active {
+  left: 0;
+  opacity: 1;
+}
+
+.slide-out-left {
+  animation: slideOutLeft 0.8s ease forwards;
+}
+.slide-out-right {
+  animation: slideOutRight 0.8s ease forwards;
+}
+.slide-in-right {
+  animation: slideInRight 0.8s ease forwards;
+}
+.slide-in-left {
+  animation: slideInLeft 0.8s ease forwards;
+}
+
+
+@keyframes slideOutLeft {
+  from {
+    left: 0;
+    opacity: 1;
+  }
+  to {
+    left: -105%;
+    opacity: 0.8;
+  }
+}
+
+@keyframes slideInRight {
+  from {
+    left: 105%;
+    opacity: 0.8;
+  }
+  to {
+    left: 0;
+    opacity: 1;
+  }
+}
+
+@keyframes slideOutRight {
+  from {
+    left: 0;
+    opacity: 1;
+  }
+  to {
+    left: 105%;
+    opacity: 0.8;
+  }
+}
+
+@keyframes slideInLeft {
+  from {
+    left: -105%;
+    opacity: 0.8;
+  }
+  to {
+    left: 0;
+    opacity: 1;
+  }
+}
+.nav-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(229, 223, 223, 0.4);
+  color: black;
+  border: none;
+  width: 28px;
+  height: 28px;
+  border-radius: 100%;
+  cursor: pointer;
+  z-index: 10;
+}
+
+.left-btn {
+  left: 5px;
+}
+
+.right-btn {
+  right: 5px;
+}
+
+.nav-btn:hover {
+  background: rgba(0,0,0,0.7);
+}
+.dashboard-header-part1{
+    width: 40%;
+}
+.dashboard-header-part2{
+    width: 60%;
+}
+
+@media(max-width:700px){
+.dashboard-header-section1{
+     
+    flex-direction: var(--flex-direction);
+}
+ .dashboard-header-part1{
+  
+    width: 90%; 
+}
+.dashboard-header-part2{
+    width: 90%;
+}
+}
