@@ -5,6 +5,9 @@ import viteLogo from '/vite.svg'
 import { Routes ,Route } from 'react-router-dom'
 import Layout from './Layout'
 import Dasboard from "./Component/Strcture/Dashboard"
+import "slick-carousel/slick/slick.css"; 
+import "slick-carousel/slick/slick-theme.css";
+
 
 function App() {
 

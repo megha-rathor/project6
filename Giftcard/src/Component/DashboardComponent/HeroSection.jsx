@@ -7,7 +7,7 @@ import { faChevronLeft, faChevronRight } from "@fortawesome/free-solid-svg-icons
 import img3 from "../../assets/card_img-3.webp"
 import img2 from "../../assets/card_img2.webp"
 
-export default function OfferComponent(){
+export default function HeroSection(){
       
      let images=[img2,img3]
     const [currentImgIndex, setCurrentImgIndex] = useState(0);
@@ -81,7 +81,7 @@ export default function OfferComponent(){
             <FontAwesomeIcon icon={faChevronRight} />
           </button>
         </div>
-                    <div className="ms-4 mt-5 d-flex flex-column align-items-center dashboard-header-part2 ">
+                    <div className="ms-4 mt-5 d-flex flex-column align-items-center justify-content-center dashboard-header-part2 ">
                         <h1>Unlock instant savings</h1><h1> on 300+ brands with </h1> <h1>Gift Cards</h1>
                           <div >Save With Dealzy</div>
                         

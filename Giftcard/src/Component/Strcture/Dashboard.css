@@ -8,7 +8,7 @@
    --justify-content: space-between;
    --justify-content-center: center;
   --border:1px solid  rgb(228, 117, 26);
-  --border-radius: 8px;
+  --border-radius: 16px;
 
 }
 
@@ -16,46 +16,16 @@
     border: var(--border);
     border-radius: var(--border-radius);
 }
-/* Navbar */
 
-.gift-card-navbar{
-     position: sticky;
-     top: 0;
-     left: 0;
-     right: 0;
-    background-color: var(--bg-color1);
-     padding: 30px;
-}
-.gift-card-nav{
-    display: var(--display1);
-    
-    justify-content: var(--justify-content);
-}
-.gift-card-navoption{
-   
-    display: var(--display1);
-    align-items: var(--align-item);
-}
-.gift-card-navsearch{
-    width: 60%;
-    height: 60%
-
-}
 
 /* Dashboard */
 
-
+.gift-card-dashboard{
+ background-color: rgba(0, 0, 0, 0.027);
+}
 /* OfferComponent */
 
-/* .dashboard-header{
 
-    background-image: url("/gifcad-bgimg.jpeg");
-    background-size: cover;
-    background-repeat: no-repeat;
-    background-color: var( --bg-color1 );
-    width: 100%;
-  
-} */
 .dashboard-header {
   position: relative;
   width: 100%;
@@ -85,12 +55,6 @@
 
 
 
-.dashboard-header-part1 {
-  width: 35%;
-  height: 250px;
-  overflow: hidden;
-  position: relative;
-}
 
 .gift-card-img {
   position: absolute;
@@ -190,6 +154,9 @@
 }
 .dashboard-header-part1{
     width: 40%;
+      height: 350px;
+  overflow: hidden;
+  position: relative;
 }
 .dashboard-header-part2{
     width: 60%;
@@ -207,4 +174,11 @@
 .dashboard-header-part2{
     width: 90%;
 }
+}
+/* PopularDeals */
+.gift-card-background{
+    border-radius: 16px;
+    border: 1px solid #ddd;
+    background: white;
+   
 }
